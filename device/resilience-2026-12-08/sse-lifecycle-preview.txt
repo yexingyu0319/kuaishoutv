@@ -1,0 +1,6 @@
+12-08 17:36:51.419 22285 22285 I CatalogPlayback: SSE 连接 roomId=iRYEKRDRLXc
+12-08 17:37:00.615 22285 22285 I CatalogPlayback: SSE 断开 roomId=iRYEKRDRLXc
+12-08 17:37:00.621 22285 22285 I CatalogPlayback: SSE 连接 roomId=7adGiFPKOok
+12-08 17:37:00.643 22285 22285 I CatalogPlayback: SSE 断开 roomId=7adGiFPKOok
+12-08 17:37:00.646 22285 22285 I CatalogPlayback: SSE 连接 roomId=OXiClwps6UQ
+12-08 17:37:04.825 22285 22285 I CatalogPlayback: SSE 断开 roomId=OXiClwps6UQ

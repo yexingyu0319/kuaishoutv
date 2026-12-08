@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ks_bg">#FF0F0F12</color>
+    <color name="ks_card">#FF1C1C22</color>
+    <color name="ks_card_focus">#FFFF4E2E</color>
+    <color name="ks_accent">#FFFF4E2E</color>
+    <color name="ks_text">#FFF2F2F5</color>
+    <color name="ks_text_dim">#FF9A9AA6</color>
+    <color name="ks_scrim">#B3000000</color>
+</resources>

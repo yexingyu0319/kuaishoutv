@@ -1,0 +1,6 @@
+12-08 17:36:49.705  5068  5068 I CatalogPlayback: SSE 连接 roomId=5CDhwHYIG8U
+12-08 17:36:59.941  5068  5068 I CatalogPlayback: SSE 断开 roomId=5CDhwHYIG8U
+12-08 17:36:59.960  5068  5068 I CatalogPlayback: SSE 连接 roomId=kLd-BY8ZKzY
+12-08 17:37:00.011  5068  5068 I CatalogPlayback: SSE 断开 roomId=kLd-BY8ZKzY
+12-08 17:37:00.022  5068  5068 I CatalogPlayback: SSE 连接 roomId=LJZeW_mh0_o
+12-08 17:37:05.167  5068  5068 I CatalogPlayback: SSE 断开 roomId=LJZeW_mh0_o

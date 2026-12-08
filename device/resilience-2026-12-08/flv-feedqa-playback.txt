@@ -1,0 +1,6 @@
+12-08 16:45:48.830 27549 27549 I CatalogPlayback: Open card=live:0dS13R_pJDI source=live
+12-08 16:45:50.157 27549 27549 I CatalogPlayback: First frame live:0dS13R_pJDI route=0
+12-08 16:46:02.504 27549 27549 I CatalogPlayback: Open card=live:b-FeRlcm13E source=live
+12-08 16:46:03.304 27549 27549 I CatalogPlayback: First frame live:b-FeRlcm13E route=0
+12-08 16:46:20.171 27549 27549 I CatalogPlayback: Open card=live:rW6O6csopNo source=live
+12-08 16:46:21.323 27549 27549 I CatalogPlayback: First frame live:rW6O6csopNo route=0

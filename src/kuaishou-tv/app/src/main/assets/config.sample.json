@@ -1,0 +1,43 @@
+{
+  "_说明": "把本文件改好后，用 adb push 推到 /sdcard/Android/data/com.yg.kstv/files/config.json，重启 App 生效。不要放进 assets 里当正式配置，方便随时换。",
+  "_body转义方法": "DevTools 里 Copy as cURL 拿到 --data-raw 的整段 JSON，用 tools/escape-body.ps1 转义后粘进 body 字段",
+
+  "cookie": "did=web_请替换; kuaishou.web.cp.api_st=请替换; kuaishou.web.cp.api_ph=请替换",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+  "referer": "https://www.kuaishou.com/",
+  "webShellUrl": "https://www.kuaishou.com/short-drama",
+  "headers": {
+    "Origin": "https://www.kuaishou.com"
+  },
+
+  "api": {
+    "feed": {
+      "url": "https://www.kuaishou.com/graphql",
+      "method": "POST",
+      "body": "{\"operationName\":\"visionSearchPhoto\",\"variables\":{\"keyword\":\"短剧\",\"pcursor\":\"{page}\",\"page\":\"search\"},\"query\":\"把这里整段替换成你抓到的 query\"}",
+      "listPath": "data.visionSearchPhoto.feeds",
+      "idPath": "photo.id",
+      "titlePath": "photo.caption",
+      "coverPath": "photo.coverUrl",
+      "descPath": "photo.duration",
+      "urlPath": "photo.photoUrl"
+    },
+    "detail": {
+      "url": "https://www.kuaishou.com/graphql",
+      "method": "POST",
+      "body": "{\"operationName\":\"visionSearchPhoto\",\"variables\":{\"keyword\":\"{id}\",\"pcursor\":\"1\",\"page\":\"search\"},\"query\":\"把这里整段替换成你抓到的 query\"}",
+      "listPath": "data.visionSearchPhoto.feeds",
+      "idPath": "photo.id",
+      "titlePath": "photo.caption",
+      "coverPath": "photo.coverUrl",
+      "descPath": "photo.duration",
+      "urlPath": "photo.photoUrl"
+    },
+    "play": {
+      "url": "",
+      "method": "POST",
+      "body": "",
+      "urlPath": "photo.photoUrl"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+--------- beginning of main
+12-08 16:56:09.813 18054 18054 I CatalogPlayback: Open card=live:i9JVxjt2ASU source=live
+12-08 16:56:11.224 18054 18054 I CatalogPlayback: First frame live:i9JVxjt2ASU route=0
+12-08 16:56:12.337 18054 18054 I CatalogPlayback: Open card=live:-kmqN9SGB9U source=live
+12-08 16:56:13.213 18054 18054 I CatalogPlayback: First frame live:-kmqN9SGB9U route=0
+12-08 16:56:13.680 18054 18054 I CatalogPlayback: Open card=live:skhy-B6wGn8 source=live
+12-08 16:56:15.321 18054 18054 I CatalogPlayback: First frame live:skhy-B6wGn8 route=0
+12-08 16:56:16.284 18054 18054 I CatalogPlayback: Open card=live:fGgAPF7Kinc source=live
+12-08 16:56:17.995 18054 18054 I CatalogPlayback: First frame live:fGgAPF7Kinc route=0
+12-08 16:56:18.823 18054 18054 I CatalogPlayback: Open card=live:7HYZiudEZH8 source=live
+12-08 16:56:20.727 18054 18054 I CatalogPlayback: First frame live:7HYZiudEZH8 route=0
+12-08 16:56:21.345 18054 18054 I CatalogPlayback: Open card=live:DFmJlTStAiQ source=live
+12-08 16:56:22.297 18054 18054 I CatalogPlayback: First frame live:DFmJlTStAiQ route=0
+12-08 16:56:22.719 18054 18054 I CatalogPlayback: Open card=live:ZTdidOe0tlM source=live
+12-08 16:56:23.332 18054 18054 I CatalogPlayback: First frame live:ZTdidOe0tlM route=0
+12-08 16:56:24.080 18054 18054 I CatalogPlayback: Open card=live:Y8fuE9F0ljI source=live
+12-08 16:56:24.560 18054 18054 I CatalogPlayback: First frame live:Y8fuE9F0ljI route=0
+12-08 16:56:25.502 18054 18054 I CatalogPlayback: Open card=live:LY4555Q3c4w source=live
+12-08 16:56:26.536 18054 18054 I CatalogPlayback: First frame live:LY4555Q3c4w route=0
+12-08 16:56:26.863 18054 18054 I CatalogPlayback: Open card=live:UnfCKrVxnVw source=live
+12-08 16:56:28.848 18054 18054 I CatalogPlayback: First frame live:UnfCKrVxnVw route=0
+12-08 16:56:29.492 18054 18054 I CatalogPlayback: Open card=live:EbDAfwtViI0 source=live
+12-08 16:56:30.341 18054 18054 I CatalogPlayback: First frame live:EbDAfwtViI0 route=0
+12-08 16:56:30.824 18054 18054 I CatalogPlayback: Open card=live:9eSDnO7F7HE source=live
+12-08 16:56:31.753 18054 18054 I CatalogPlayback: First frame live:9eSDnO7F7HE route=0
+12-08 16:56:32.212 18054 18054 I CatalogPlayback: Open card=live:XpiH3jLXg_Y source=live
+12-08 16:56:45.360 18054 18054 I CatalogPlayback: First frame live:XpiH3jLXg_Y route=1
+12-08 16:56:46.385 18054 18054 I CatalogPlayback: Open card=live:KOhlvxQXfDg source=live
+12-08 16:56:49.546 18054 18054 I CatalogPlayback: First frame live:KOhlvxQXfDg route=0
+12-08 16:56:50.322 18054 18054 I CatalogPlayback: Open card=live:ZWN4qkhOgac source=live
+12-08 16:56:51.067 18054 18054 I CatalogPlayback: First frame live:ZWN4qkhOgac route=0
+12-08 16:56:51.712 18054 18054 I CatalogPlayback: Open card=live:1emCYqkmwrc source=live
+12-08 16:56:53.597 18054 18054 I CatalogPlayback: First frame live:1emCYqkmwrc route=0
+12-08 16:56:54.349 18054 18054 I CatalogPlayback: Open card=live:KK4want_T2w source=live
+12-08 16:56:56.106 18054 18054 I CatalogPlayback: First frame live:KK4want_T2w route=0
+12-08 16:56:57.010 18054 18054 I CatalogPlayback: Open card=live:FZE_AOpmBJI source=live
+12-08 16:56:58.364 18054 18054 I CatalogPlayback: First frame live:FZE_AOpmBJI route=0

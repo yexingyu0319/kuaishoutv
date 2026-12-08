@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- 快手 CDN 大量走 http/https 混合，盒子端放开明文，避免 302 明文播放失败 -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

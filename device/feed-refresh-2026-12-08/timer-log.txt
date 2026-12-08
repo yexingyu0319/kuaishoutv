@@ -1,0 +1,2 @@
+Same batch while card focused: True
+New batch while tab focused: True

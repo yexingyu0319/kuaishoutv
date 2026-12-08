@@ -1,0 +1,44 @@
+# ---- 构建产物与缓存（体积大、可重建）----
+src/**/build/
+src/**/.gradle/
+src/**/.tmp/
+src/**/.android-home/
+src/**/.kotlin/
+*.apk
+*.aab
+*.jar
+
+# ---- 运行时状态与凭证（绝对不能提交）----
+.tmp/
+.state/
+cookie*.json
+*kstv-token*
+credentials*
+*.env
+.env.*
+
+# ---- 第三方仓库副本（自有上游，不重复提交）----
+.tmp/ref-spider/
+.tmp/ref-orig/
+
+# ---- 设备与采集产物 ----
+device/*.png
+!device/box-live2.png
+!device/box-liveplay.png
+!device/box-danmaku.png
+!device/box-personalized2.png
+!device/phone-catalog.png
+!device/phone-offline.png
+apk/history/
+dm_*.jsonl
+
+# ---- 系统与编辑器 ----
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
+*.log.err
+
+# ---- 大型媒体/样本 ----
+samples/*.mp4
+samples/*.png

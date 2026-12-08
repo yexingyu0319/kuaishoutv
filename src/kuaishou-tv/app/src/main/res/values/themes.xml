@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.KsTv" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/ks_bg</item>
+        <item name="android:colorBackground">@color/ks_bg</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.KsTv.Player" parent="@style/Theme.KsTv">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowBackground">#FF000000</item>
+    </style>
+</resources>

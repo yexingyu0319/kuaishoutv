@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">快手TV</string>
+    <string name="loading">加载中…</string>
+    <string name="empty">暂时没取到内容，按返回键重新进入试试</string>
+    <string name="retry">重新加载</string>
+    <string name="topic_hint">选择话题开始刷视频</string>
+    <string name="player_hint">上下键切换视频 · 左右键切换话题 · 确认键暂停 · 返回键退出</string>
+</resources>
